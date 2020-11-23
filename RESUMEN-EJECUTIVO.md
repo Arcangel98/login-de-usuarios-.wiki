@@ -4,7 +4,7 @@
 La aplicación cuenta con inicio de sesión para el personal de la tienda y para el dueño de la empresa/tienda.
 
 
-## DESCRIPCIÓN
+## PROBLEMA IDENTIFICADO
  El negocio en donde se implementará el proyecto lleva ya años laborando, pero nunca se ha implementado un método de punto de venta. El método que se ha estado ocupando hasta la fecha es por medio de registros en papel, es quizás un método de conteo sutil, pero muy tardado. Además de esto, existe un problema que también se necesita minimizar y es que cuando llega un conocido o amigo de los dueños del negocio, suelen llevarse productos que no se contabilizan y no se sabe de manera exacta cuanto producto es el faltante. 
 
 ## SOLUCIÓN 
