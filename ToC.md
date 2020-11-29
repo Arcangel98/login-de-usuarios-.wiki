@@ -6,7 +6,7 @@
 
 ## INSTALACIÓN............................https://github.com/Arcangel98/login-de-usuarios-/wiki/INSTALACI%C3%93N
 
-## CONFIGURACIÓN..........................
+## CONFIGURACIÓN..........................https://github.com/Arcangel98/login-de-usuarios-/wiki/CONFIGURACI%C3%93N
 
 ## USO....................................
 
