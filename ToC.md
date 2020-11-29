@@ -10,6 +10,6 @@
 
 ## USO....................................https://github.com/Arcangel98/login-de-usuarios-/wiki/USO
 
-## CONTRIBUCIÓN...........................
+## CONTRIBUCIÓN...........................https://github.com/Arcangel98/login-de-usuarios-/wiki/CONTRIBUCI%C3%93N
 
 ## ROADMAP................................https://github.com/Arcangel98/login-de-usuarios-/wiki/ROADMAP
