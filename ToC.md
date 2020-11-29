@@ -8,7 +8,7 @@
 
 ## CONFIGURACIÓN..........................https://github.com/Arcangel98/login-de-usuarios-/wiki/CONFIGURACI%C3%93N
 
-## USO....................................
+## USO....................................https://github.com/Arcangel98/login-de-usuarios-/wiki/USO
 
 ## CONTRIBUCIÓN...........................
 
